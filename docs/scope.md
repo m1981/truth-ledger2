@@ -31,7 +31,7 @@ installation is one of many and holds no privilege.
 
 ## Refusals
 
-These four sentences are the floor every future "no" stands on. Each
+These five sentences are the floor every future "no" stands on. Each
 one exists because its absence was measured, at cost, in truth-ledger v1.
 
 **R1 — No validation.** This system will never judge whether a sentence

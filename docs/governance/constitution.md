@@ -1,6 +1,8 @@
 # Constitution — how anything enters this system
 
-Status: PROPOSED (2026-08-31), ratified together with `docs/scope.md`.
+Status: **ACCEPTED** (operator ruling of 2026-08-31, together with
+`docs/scope.md`; status line updated 2026-08-31 on operator instruction
+after external review noted it still read PROPOSED).
 
 Scope (`docs/scope.md`) says what this system refuses to be. This file
 says how anything gets in. Six rules. Every rule below was bought by a
@@ -46,6 +48,16 @@ different principles; every session locally-rationally started at 001.
 `tier: engine-dev` (lives here, never installs) or `tier: client`
 (ships, minimal, scope-gated). An unlabeled instrument does not enter.
 *Bought by:* same incident as C4.
+
+## The founding exception is closed (operator ruling, 2026-08-31)
+
+The six rules above were bought with a second currency: lessons of
+truth-ledger v1, which have no register here and are not falsifiable
+inside this repository. External review correctly named this an
+unregistered purchase currency — a standing gap in C1. Ruling: that
+currency was **valid once, at founding, and is now closed**. From this
+ruling forward the only purchase currency is a filed `CMP-` complaint;
+an appeal to "a v1 lesson" buys nothing.
 
 ## Order of first work (binding)
 

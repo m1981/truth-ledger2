@@ -18,8 +18,11 @@ if printf '%s' "$BODY" | grep -q '[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]'; then
     exit 1
 fi
 
-# Detector 2: unambiguous Polish function words.
-if printf '%s' "$BODY" | grep -qiE '(^|[^a-z])(oraz|się|żeby|jest|czyli|które|który)([^a-z]|$)'; then
+# Detector 2: unambiguous Polish function words. "jest" was removed
+# 2026-08-31: it collides with the Jest test framework, one of the most
+# common words in business-software commit logs (measured: three
+# plausible English messages blocked). The narrow-list tradeoff stands.
+if printf '%s' "$BODY" | grep -qiE '(^|[^a-z])(oraz|się|żeby|czyli|które|który)([^a-z]|$)'; then
     echo "commit-msg: Polish word detected in commit message (AGENTS.md rule 7: English only)." >&2
     echo "commit-msg: gate bought by CMP-001; false alarm? record it in docs/governance/gate-metrics.md and use --no-verify." >&2
     exit 1

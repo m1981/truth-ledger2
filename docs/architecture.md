@@ -1,9 +1,11 @@
 # Architecture — engine, installations, and the one rule for LLMs
 
-Status: **PROPOSED** (drafted 2026-08-31; must survive one adversarial
-falsification round before it may be ruled on).
+Status: **ACCEPTED** (drafted 2026-08-31; survived one adversarial
+falsification round the same day — 7 blocking findings amended before
+ruling).
 
-Ruling: _______________ (operator, date)
+Ruling: ACCEPTED — operator ruling of 2026-08-31, recorded by the
+agent on the operator's explicit instruction.
 
 ## Role of this document
 

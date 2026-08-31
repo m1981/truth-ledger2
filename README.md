@@ -7,7 +7,7 @@ question:
 > describes?
 
 Verification, not validation — it will never tell you a sentence is
-about the wrong thing. See `docs/scope.md` for the four refusals that
+about the wrong thing. See `docs/scope.md` for the five refusals that
 define the product; they are the product.
 
 ## Architecture in one paragraph
@@ -35,8 +35,7 @@ through complaints (constitution C1).
 2. `docs/governance/constitution.md` — how anything enters (6 rules,
    each priced by a named v1 failure)
 3. `docs/architecture.md` — engine, installations, the LLM rule
-   (PROPOSED)
-4. `docs/features.md` — the designed genome, F-1..F-8 (PROPOSED)
+4. `docs/features.md` — the designed genome, F-1..F-8
 5. `docs/registers/prefixes.md` — identifier allocation
 6. `docs/complaints/README.md` — the door mechanisms enter through
 7. `AGENTS.md` — conduct for agents working here

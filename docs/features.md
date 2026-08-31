@@ -1,9 +1,14 @@
 # Feature map — the designed genome and what it costs to activate
 
-Status: **PROPOSED** (drafted 2026-08-31; must survive one adversarial
-falsification round before it may be ruled on).
+Status: **ACCEPTED** (drafted 2026-08-31; survived one adversarial
+falsification round the same day — 7 blocking findings amended before
+ruling).
 
-Ruling: _______________ (operator, date)
+Ruling: ACCEPTED — operator ruling of 2026-08-31, recorded by the
+agent on the operator's explicit instruction. The ruling explicitly
+accepts F-1's scope bridge (an untestable sentence can never be
+correspondence-checked, so F-1 polices eligibility for the one
+question); F-1's gating layer therefore stands.
 
 ## Lifecycle: DESIGNED → BOUGHT → BUILT
 
@@ -176,7 +181,8 @@ hash, or the sentence is not capsule material (scope R2).
 **Transplants:** tool qualification's premise (DO-330: never trust an
 unchecked checker) and fault seeding (Mills 1972), at hobby weight.
 
-**Mechanics.** Constitution C2 and C3 *are* this feature: every gate is
+**Mechanics.** The discipline is owned by the constitution (C2, C3);
+F-6 is its instantiation record, not its source: every gate is
 witnessed red on a seeded fault before it may block, and is born with a
 metric row and probation date in `gate-metrics.md`. First live
 instance: `scripts/githooks/commit-msg` (bought by CMP-001, witnessed
@@ -240,6 +246,17 @@ Each of these is a deliberate absence, priced:
   played by C3 probation (gates die by their own record) and the
   operator's rulings.
 - **Validation and process assurance** — scope R1 and R4.
+
+## Declared ceiling of this class of apparatus
+
+truth-ledger v1's most valuable self-measurement, adopted here as a
+disclosure: catches in this class of apparatus concern **form** —
+correspondence, presence, staleness of sentences — not the substance
+of the work the sentences describe. The measurement lives in v1's
+catch-log records, not here, and is cited unverified (AGENTS.md
+rule 8). A buyer reading this map should read it with that ceiling in
+view: nothing in F-1..F-8 will ever say the work was good, only that
+the record of it still corresponds.
 
 ## Consistency clauses
 

@@ -6,7 +6,7 @@ nothing by its probation date.
 
 | Gate | Tier | Bought by | Born | Witnessed red | Catches | False alarms | Probation |
 |---|---|---|---|---|---|---|---|
-| `scripts/githooks/commit-msg` | engine-dev | CMP-001 | 2026-08-31 | 2026-08-31 (seeded: the CMP-001 message itself) | 0 | 0 | 2026-11-30 |
+| `scripts/githooks/commit-msg` | engine-dev | CMP-001 | 2026-08-31 | 2026-08-31 detector 1 (seeded: the CMP-001 message itself); 2026-08-31 detector 2 (seeded: diacritic-free Polish with "oraz") | 0 | 0 (design-time: "jest" collision with the Jest framework measured by external review before any real block; word removed same day) | 2026-11-30 |
 
 Counting rules:
 
