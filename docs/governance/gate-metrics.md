@@ -15,3 +15,8 @@ Counting rules:
   this table, made in the same session that saw the event.
 - "Witnessed red" cites the seeded fault that proved the gate can fail
   (C2). A gate without that cell never blocks.
+- Probation dates are swept by people, not hope: **any session that
+  edits a gate or this file checks every probation date first** and
+  retires what its record has already killed. A false alarm is
+  recorded by whoever overrides the gate, in the same commit as the
+  `--no-verify` — an unrecorded override is itself a reportable event.

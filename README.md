@@ -19,19 +19,24 @@ installation, which uses exactly the public surface a client
 installation gets — no private doors. Client evidence never leaves the
 client's repository.
 
-## Current state: founding documents, zero mechanisms
+## Current state: founding documents, one mechanism
 
-This is deliberate, and it is the single largest lesson of
-truth-ledger v1: **refusal before mechanism.** The order of first work
-is binding and lives at the end of
-`docs/governance/constitution.md` — ratify, file the first complaint,
-build the first gate that turns red on it, then stop.
+The founding principle is **refusal before mechanism** — the single
+largest lesson of truth-ledger v1. One mechanism exists, and it entered
+by the book: CMP-001 (the founding agent broke its own English-only
+rule within minutes) bought `scripts/githooks/commit-msg`, witnessed
+red before it was allowed to block. Everything else is DESIGNED, not
+built: the genome lives in `docs/features.md` and activates only
+through complaints (constitution C1).
 
 ## Read order
 
 1. `docs/scope.md` — what this refuses to be (5 refusals)
 2. `docs/governance/constitution.md` — how anything enters (6 rules,
    each priced by a named v1 failure)
-3. `docs/registers/prefixes.md` — the one register that exists
-4. `docs/complaints/README.md` — the door mechanisms enter through
-5. `AGENTS.md` — conduct for agents working here
+3. `docs/architecture.md` — engine, installations, the LLM rule
+   (PROPOSED)
+4. `docs/features.md` — the designed genome, F-1..F-8 (PROPOSED)
+5. `docs/registers/prefixes.md` — identifier allocation
+6. `docs/complaints/README.md` — the door mechanisms enter through
+7. `AGENTS.md` — conduct for agents working here

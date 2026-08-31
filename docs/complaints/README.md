@@ -14,7 +14,7 @@ exactly four fields:
 Sentence:   the concrete written sentence that stopped being true
 Noticed:    when and how the drift was noticed (or that it was not)
 Cost:       what the stale sentence cost, as specifically as known
-Disposition: open | bought <mechanism> (date) | declined (reason, date)
+Disposition: open | bought F-N: <mechanism> (date) | declined (reason, date)
 ```
 
 Rules:
@@ -23,5 +23,8 @@ Rules:
   does not.
 - One complaint can buy at most one mechanism; a mechanism wanting a
   broader mandate needs more complaints, not a broader reading.
+- A `bought` disposition is written or countersigned by the operator,
+  never solely by the agent that filed the complaint or wants the
+  mechanism.
 - "This would obviously be useful" is not a complaint. That sentence
   built truth-ledger v1's ballast.
