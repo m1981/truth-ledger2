@@ -1,0 +1,28 @@
+#!/bin/sh
+# commit-msg — reject commit messages written in Polish.
+# tier: engine-dev (polices this repository's own commits; never installs)
+# Bought by: CMP-001. Metric row: docs/governance/gate-metrics.md.
+#
+# Mechanical by design (scope R2): two cheap detectors, no language
+# model. Misses diacritic-free Polish on purpose — a narrow gate that
+# is right beats a wide one that cries wolf (constitution C3).
+
+MSG_FILE="$1"
+# Strip comment lines before judging.
+BODY=$(grep -v '^#' "$MSG_FILE")
+
+# Detector 1: Polish diacritics.
+if printf '%s' "$BODY" | grep -q '[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]'; then
+    echo "commit-msg: Polish diacritics in commit message (AGENTS.md rule 7: English only)." >&2
+    echo "commit-msg: gate bought by CMP-001; false alarm? record it in docs/governance/gate-metrics.md and use --no-verify." >&2
+    exit 1
+fi
+
+# Detector 2: unambiguous Polish function words.
+if printf '%s' "$BODY" | grep -qiE '(^|[^a-z])(oraz|się|żeby|jest|czyli|które|który)([^a-z]|$)'; then
+    echo "commit-msg: Polish word detected in commit message (AGENTS.md rule 7: English only)." >&2
+    echo "commit-msg: gate bought by CMP-001; false alarm? record it in docs/governance/gate-metrics.md and use --no-verify." >&2
+    exit 1
+fi
+
+exit 0
