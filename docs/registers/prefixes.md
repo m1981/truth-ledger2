@@ -31,6 +31,7 @@ Rules:
 |---|---|---|---|---|
 | 1 | this repository (dogfood) | HEAD (engine-dev runs hot, by design) | 2026-08-31 (CMP-002) | live |
 | 2 | `~/PycharmProjects/kuchnie` (github.com/m1981/kuchnie) | v0.1.2 | 2026-09-01 (operator ruling O1, after the v1 freeze there; re-pinned twice same day — v0.1.1 after the slug-scoping fix its own first run bought, v0.1.2 after the CMP-020 citation-scope fix; row corrected 2026-09-02, verified by hash against the tag) | live |
+| 3 | `~/PycharmProjects/temp` (github.com/m1981/corpus, private; a legal case file, not code) | v0.1.2 (scripts/tl2 sha256 d5e86714a7691f74…) | 2026-09-05 (operator ruling D1 in the consumer's 19_EWALUACJA; 22 capsules; check gated STALE-only in pre-commit, SUSPECT re-anchored by a maintenance script) | live |
 
 Installation state (capsules.jsonl, its cap-/ret- ids) never leaves
 its repository (scope R5) and stores are never merged across
