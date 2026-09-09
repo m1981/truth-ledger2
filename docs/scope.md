@@ -49,6 +49,11 @@ process is consulting, not this product.
 metrics — lives inside the installation that produced it. A client's
 evidence never leaves the client's repository.
 
+**R6 — Bez normatywnych zdań o pracy.** Do zapisów założycielskich wchodzą wyłącznie zdania dwóch rodzajów: r
+ozróżnienia (podające, co wypada po każdej stronie granicy) i twierdzenia z zakresem (podające, kiedy przestają obowiązywać). 
+Zdanie postulujące, jak należy pracować, nie wchodzi — należy do człowieka albo nie istnieje tutaj.
+
+
 ## The declared ceiling
 
 truth-ledger v1's most valuable self-measurement, adopted here as a
